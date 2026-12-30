@@ -1,0 +1,4 @@
+python3 train.py --board-size 19 \
+  --dataset-dir 19x19_go/go_dataset_professional_10k --epochs 5 --seed 42
+
+python3 train.py --board-size 19 --epochs 10 --resume
