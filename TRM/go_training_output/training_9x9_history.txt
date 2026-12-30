@@ -1,3 +1,16 @@
 python3 train.py --board-size 9 --epochs 20
 
 python3 train.py --board-size 9 --epochs 50 --resume
+
+python train.py \
+    --board-size 9 \
+    --resume \
+    --epochs 60 \
+    --learning-rate 5e-5 \
+    --min-learning-rate 5e-6 \
+    --warmup-ratio 0.01
+
+Metrica	Epoca 51	Epoca 60	Variazione
+Validation Loss	1.7899	1.7040	-0.0859
+Validation Top-1	44.88%	47.33%	+2.45 pp
+Validation Top-3	71.56%	74.02%	+2.46 pp
