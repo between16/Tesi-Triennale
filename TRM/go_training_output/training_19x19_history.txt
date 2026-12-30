@@ -2,3 +2,18 @@ python3 train.py --board-size 19 \
   --dataset-dir 19x19_go/go_dataset_professional_10k --epochs 5 --seed 42
 
 python3 train.py --board-size 19 --epochs 10 --resume
+
+python train.py \
+    --board-size 19 \
+    --resume \
+    --epochs 12 \
+    --learning-rate 1e-5 \
+    --min-learning-rate 1e-6 \
+    --warmup-ratio 0
+
+------------------------------------------------------------------------------
+Epoch 12 Validation -> Val Loss: 2.6027 | Val Top-1: 36.32% | Val Top-3: 57.04%
+------------------------------------------------------------------------------
+Best inference checkpoint saved: /home/f/Documents/GitHub/Tesi-Triennale/TRM/checkpoints/19x19_go/best_model.pt (Val Loss: 2.6027)
+Epoch 12 elapsed: 53.8 min; training throughput including validation: 516.7 examples/s
+(tesi-triennale) f@f-CAPTIVA-PC:~/Documents/GitHub/Tesi-Triennale/TRM$ ^C
