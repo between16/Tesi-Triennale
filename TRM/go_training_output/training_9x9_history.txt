@@ -14,3 +14,17 @@ Metrica	Epoca 51	Epoca 60	Variazione
 Validation Loss	1.7899	1.7040	-0.0859
 Validation Top-1	44.88%	47.33%	+2.45 pp
 Validation Top-3	71.56%	74.02%	+2.46 pp
+
+
+python train.py \
+    --board-size 9 \
+    --resume \
+    --epochs 80 \
+    --learning-rate 5e-6 \
+    --min-learning-rate 1e-6 \
+    --warmup-ratio 0
+
+Epoch 80 Validation -> Val Loss: 1.6919 | Val Top-1: 47.73% | Val Top-3: 74.04%
+------------------------------------------------------------------------------
+Best inference checkpoint saved: /home/f/Documents/GitHub/Tesi-Triennale/TRM/checkpoints/best_model.pt (Val Loss: 1.6919)
+Epoch 80 elapsed: 2.0 min; training throughput including validation: 2766.7 examples/s
